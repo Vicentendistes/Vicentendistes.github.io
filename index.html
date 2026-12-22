@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mi MPC conecta Gmail, Google Drive y Google Calendar con T3 Code para uso personal.">
+  <title>Mi MPC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-current="page">Mi MPC</a>
+      <nav aria-label="Navegación principal">
+        <a href="privacidad.html">Privacidad</a>
+        <a href="mailto:vicho.tkd123@gmail.com">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="titulo">
+        <div>
+          <h1 id="titulo">Tu Google, a una <em>pregunta</em> de distancia</h1>
+          <p>Mi MPC es un conector de uso personal. Te permite buscar correos, consultar archivos y gestionar eventos desde un chat de T3 Code con tu cuenta autorizada.</p>
+          <a class="button" href="privacidad.html">Leer política de privacidad</a>
+        </div>
+        <figure class="chat" aria-label="Ejemplo ilustrativo de una consulta" style="margin:0">
+          <p class="ask">¿Qué tengo pendiente para el viernes?</p>
+          <ul>
+            <li class="calendar"><b>calendar</b> consulta tus eventos</li>
+            <li class="gmail"><b>gmail</b> busca correos relacionados</li>
+            <li class="drive"><b>drive</b> lee el documento que menciones</li>
+          </ul>
+          <p>El asistente reúne los resultados y te responde en el mismo chat.</p>
+        </figure>
+      </section>
+
+      <section class="services" aria-labelledby="permisos">
+        <h2 id="permisos">Qué puede hacer el conector</h2>
+        <article class="service gmail">
+          <h3>Gmail</h3>
+          <p>Buscar y leer correos para responder tus consultas.</p>
+          <span class="scope">solo lectura</span>
+        </article>
+        <article class="service drive">
+          <h3>Google Drive</h3>
+          <p>Buscar archivos y consultar su información y contenido compatible.</p>
+          <span class="scope">solo lectura</span>
+        </article>
+        <article class="service calendar">
+          <h3>Google Calendar</h3>
+          <p>Consultar, crear, editar o eliminar eventos que solicites.</p>
+          <span class="scope">eventos</span>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Mi MPC</span>
+      <a href="privacidad.html">Política de privacidad</a>
+    </footer>
+  </div>
+</body>
+</html>
